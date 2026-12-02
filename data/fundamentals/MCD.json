@@ -4,13 +4,13 @@
  "sector": "Consumer Cyclical",
  "industry": "Restaurants",
  "currency": "USD",
- "price": 278.42,
+ "price": 271.82,
  "shares_out": 705784744.0,
  "beta": 0.431,
- "ev_ebitda": 16.574,
+ "ev_ebitda": 16.265,
  "analyst_growth": [
-  0.0366,
-  0.0091
+  0.0365,
+  0.0087
  ],
  "years": {
   "2022": {
@@ -94,5 +94,5 @@
    "nwc_investment": -106000000.0
   }
  },
- "fetched": "2026-12-01"
+ "fetched": "2026-12-02"
 }
