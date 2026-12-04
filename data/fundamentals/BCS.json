@@ -4,9 +4,9 @@
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "currency": "GBP",
- "price": 21.62,
+ "price": 21.454733,
  "shares_out": 3311593172.0,
- "beta": 0.887,
+ "beta": 0.883,
  "ev_ebitda": null,
  "analyst_growth": [
   0.0743,
@@ -94,5 +94,5 @@
    "nwc_investment": 61000000.0
   }
  },
- "fetched": "2026-12-03"
+ "fetched": "2026-12-04"
 }
