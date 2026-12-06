@@ -1161,6 +1161,9 @@ def main():
     # only the first that gets through sends
     if os.environ.get("SKIP_IF_SENT") and history.already_sent(edition, today):
         print(f"The {edition} edition already went out today; nothing to do.")
+        if os.environ.get("GITHUB_OUTPUT"):  # tells the workflow to skip the dashboard rebuild
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+                f.write("skipped=1\n")
         return
     if weekly_edition:
         import weekly

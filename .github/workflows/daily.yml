@@ -35,6 +35,8 @@ jobs:
   send:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    outputs:
+      skipped: ${{ steps.letter.outputs.skipped }}
     permissions:
       contents: write  # saves each day's data back to the repo
     steps:
@@ -48,7 +50,8 @@ jobs:
         run: printf '%s\n' "$PORTFOLIO_CSV" > portfolio.csv
         env:
           PORTFOLIO_CSV: ${{ secrets.PORTFOLIO_CSV }}
-      - run: python daily_letter.py
+      - id: letter
+        run: python daily_letter.py
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -69,7 +72,9 @@ jobs:
 
   dashboard:
     needs: send
-    if: always()  # rebuild the dashboard even if the email step failed
+    # Rebuild the dashboard even if the email step failed, but not on a backup run that
+    # found today's letter already sent (nothing new to show)
+    if: always() && needs.send.outputs.skipped != '1'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -91,7 +96,8 @@ jobs:
         run: printf '%s\n' "$PORTFOLIO_CSV" > portfolio.csv
         env:
           PORTFOLIO_CSV: ${{ secrets.PORTFOLIO_CSV }}
-      - run: python build_site.py
+      - name: Build the dashboard (one retry, since Yahoo throttles bursts of requests)
+        run: python build_site.py || (sleep 90 && python build_site.py)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -100,7 +106,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   alert:
-    needs: [send, dashboard]
+    needs: send  # only a failed letter sends the alert; a dashboard failure doesn't
     if: failure() && github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
