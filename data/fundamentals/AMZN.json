@@ -4,12 +4,12 @@
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "currency": "USD",
- "price": 254.95,
+ "price": 266.0,
  "shares_out": 10813138306.0,
  "beta": 1.46,
- "ev_ebitda": 16.269,
+ "ev_ebitda": 16.307,
  "analyst_growth": [
-  0.1567,
+  0.1566,
   0.1584
  ],
  "years": {
@@ -94,5 +94,5 @@
    "nwc_investment": 19969000000.0
   }
  },
- "fetched": "2026-12-04"
+ "fetched": "2026-12-18"
 }

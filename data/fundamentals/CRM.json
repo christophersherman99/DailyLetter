@@ -4,12 +4,12 @@
  "sector": "Technology",
  "industry": "Software - Application",
  "currency": "USD",
- "price": 181.035,
+ "price": 158.895,
  "shares_out": 796000000.0,
- "beta": 1.233,
- "ev_ebitda": 14.675,
+ "beta": 1.271,
+ "ev_ebitda": 12.349,
  "analyst_growth": [
-  0.1159,
+  0.116000004,
   0.091000006
  ],
  "years": {
@@ -94,5 +94,5 @@
    "nwc_investment": 781000000.0
   }
  },
- "fetched": "2026-12-04"
+ "fetched": "2026-12-18"
 }

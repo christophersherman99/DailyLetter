@@ -4,19 +4,19 @@
  "sector": "Consumer Cyclical",
  "industry": "Restaurants",
  "currency": "USD",
- "price": 283.725,
+ "price": 284.94,
  "shares_out": 705784744.0,
  "beta": 0.399,
- "ev_ebitda": 16.695,
+ "ev_ebitda": 16.633,
  "analyst_growth": [
-  0.0366,
-  0.0063
+  0.0367,
+  0.0046
  ],
  "years": {
   "2022": {
    "fy": "2022",
    "period_end": "2022-12-31",
-   "revenue": 23182000000.0,
+   "revenue": 23183000000.0,
    "ebit": 10345000000.0,
    "da": 1871000000.0,
    "interest": 1207000000.0,
@@ -36,7 +36,7 @@
   "2023": {
    "fy": "2023",
    "period_end": "2023-12-31",
-   "revenue": 25495000000.0,
+   "revenue": 25494000000.0,
    "ebit": 11747000000.0,
    "da": 1978000000.0,
    "interest": 1361000000.0,
@@ -94,5 +94,5 @@
    "nwc_investment": -106000000.0
   }
  },
- "fetched": "2026-12-04"
+ "fetched": "2026-12-18"
 }
