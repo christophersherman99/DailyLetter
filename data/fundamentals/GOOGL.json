@@ -4,10 +4,10 @@
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "currency": "USD",
- "price": 287.81,
+ "price": 288.67,
  "shares_out": 5888000000.0,
  "beta": 1.197,
- "ev_ebitda": 18.707,
+ "ev_ebitda": 18.691,
  "analyst_growth": [
   0.2402,
   0.2789
@@ -94,5 +94,5 @@
    "nwc_investment": -618000000.0
   }
  },
- "fetched": "2026-12-22"
+ "fetched": "2026-12-23"
 }
