@@ -4,10 +4,10 @@
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "currency": "USD",
- "price": 344.91,
+ "price": 345.67,
  "shares_out": 14532182000.0,
  "beta": 1.071,
- "ev_ebitda": 29.239,
+ "ev_ebitda": 29.513,
  "analyst_growth": [
   0.1041,
   0.080699995
@@ -114,5 +114,5 @@
    "nwc_investment": 14858000000.0
   }
  },
- "fetched": "2026-12-24"
+ "fetched": "2026-12-25"
 }

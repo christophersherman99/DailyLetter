@@ -4,10 +4,10 @@
  "sector": "Healthcare",
  "industry": "Medical Devices",
  "currency": "USD",
- "price": 81.91,
+ "price": 81.62,
  "shares_out": 372950922.0,
  "beta": 1.423,
- "ev_ebitda": 19.762,
+ "ev_ebitda": 20.026,
  "analyst_growth": [
   0.1216,
   0.1031
@@ -94,5 +94,5 @@
    "nwc_investment": -103400000.0
   }
  },
- "fetched": "2026-12-24"
+ "fetched": "2026-12-25"
 }
